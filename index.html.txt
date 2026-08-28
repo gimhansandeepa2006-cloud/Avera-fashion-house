@@ -1114,3 +1114,544 @@ part1 = '''<!DOCTYPE html>
 with open('/mnt/agents/output/avera_fashion_house.html', 'w', encoding='utf-8') as f:
     f.write(part1)
 print("Part 1 written successfully")
+part2 = '''
+    <!-- Header -->
+    <header class="header" id="header">
+        <a href="#" class="brand">
+            <div class="brand-logo">A</div>
+            <div class="brand-name">AVERA <span>Fashion</span></div>
+        </a>
+        <div class="header-actions">
+            <button class="btn btn-outline" onclick="showLoginModal()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                Log In
+            </button>
+            <a href="https://wa.me/1234567890?text=Hello%20AVERA%20Fashion%20House!" target="_blank" class="btn btn-whatsapp">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Contact Us
+            </a>
+            <button class="mobile-menu-toggle" onclick="toggleSidebar()" aria-label="Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- App Layout -->
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <nav>
+                <ul class="sidebar-nav">
+                    <li><a href="#home" class="active" data-section="home">
+                        <span class="nav-icon">&#8962;</span>
+                        <span>Home</span>
+                    </a></li>
+                    <li><a href="#tshirts" data-section="tshirts">
+                        <span class="nav-icon">&#128085;</span>
+                        <span>T-Shirts</span>
+                    </a></li>
+                    <li><a href="#hoodies" data-section="hoodies">
+                        <span class="nav-icon">&#129509;</span>
+                        <span>Hoodies</span>
+                    </a></li>
+                    <li><a href="#pants" data-section="pants">
+                        <span class="nav-icon">&#128086;</span>
+                        <span>Pants</span>
+                    </a></li>
+                    <li><a href="#printed" data-section="printed">
+                        <span class="nav-icon">&#10024;</span>
+                        <span>Printed Designs</span>
+                    </a></li>
+                    <li><a href="#customize" data-section="customize">
+                        <span class="nav-icon">&#9998;</span>
+                        <span>Customize</span>
+                    </a></li>
+                    <li><a href="#story" data-section="story">
+                        <span class="nav-icon">&#128214;</span>
+                        <span>Our Story</span>
+                    </a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <p>&copy; 2026 AVERA Fashion House<br>All Rights Reserved</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero -->
+            <section class="hero" id="home">
+                <div class="hero-bg"></div>
+                <div class="hero-grid"></div>
+                <div class="hero-content">
+                    <div class="hero-label">Est. 2024 &mdash; Luxury Streetwear</div>
+                    <h1 class="hero-title">Define Your <span class="gold-text">Style</span></h1>
+                    <p class="hero-subtitle">Premium streetwear crafted for the bold. Elevate your wardrobe with AVERA's exclusive collection of modern fashion essentials.</p>
+                    <div class="hero-cta">
+                        <a href="#tshirts" class="btn btn-gold">Explore Collection</a>
+                        <a href="#customize" class="btn btn-outline">Custom Design</a>
+                    </div>
+                </div>
+                <a href="#tshirts" class="hero-scroll-indicator">
+                    <span>Scroll</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+                </a>
+            </section>
+
+            <!-- Product Racks -->
+            <section class="section racks-section" id="tshirts">
+                <div class="section-header">
+                    <div class="section-label">The Collection</div>
+                    <h2 class="section-title">Product Racks</h2>
+                    <p class="section-subtitle">Browse our curated selection of premium streetwear pieces, organized by category for your convenience.</p>
+                </div>
+                <div class="category-tabs">
+                    <button class="category-tab active" data-category="all">All Items</button>
+                    <button class="category-tab" data-category="tshirt">T-Shirts</button>
+                    <button class="category-tab" data-category="hoodie">Hoodies</button>
+                    <button class="category-tab" data-category="pants">Pants</button>
+                </div>
+                <div class="product-grid" id="productGrid"></div>
+            </section>
+
+            <!-- Printed Designs -->
+            <section class="section printed-section" id="printed">
+                <div class="section-header">
+                    <div class="section-label">Ready to Wear</div>
+                    <h2 class="section-title">Printed Designs</h2>
+                    <p class="section-subtitle">Express yourself with our exclusive graphic tees and hoodies featuring original artwork and bold statements.</p>
+                </div>
+                <div class="designs-grid" id="designsGrid"></div>
+            </section>
+
+            <!-- Customize -->
+            <section class="section customize-section" id="customize">
+                <div class="section-header">
+                    <div class="section-label">Make It Yours</div>
+                    <h2 class="section-title">Customize Your Style</h2>
+                    <p class="section-subtitle">Upload your own design or photo and we'll transform it into a premium custom-printed garment.</p>
+                </div>
+                <div class="customize-container">
+                    <div class="customize-visual">
+                        <div class="customize-preview" id="previewArea">
+                            <div class="preview-placeholder" id="previewPlaceholder">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                                <p>Your design preview will appear here</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="customize-form" id="customizeForm" onsubmit="handleCustomSubmit(event)">
+                        <div class="form-group">
+                            <label class="form-label">Your Name</label>
+                            <input type="text" class="form-input" placeholder="Enter your full name" required id="customName">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Garment Type</label>
+                            <select class="form-select" required id="garmentType">
+                                <option value="">Select garment type</option>
+                                <option value="T-Shirt">Premium T-Shirt</option>
+                                <option value="Hoodie">Oversized Hoodie</option>
+                                <option value="Long Sleeve">Long Sleeve Tee</option>
+                                <option value="Tank Top">Tank Top</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Upload Your Design</label>
+                            <div class="file-input-wrapper">
+                                <input type="file" class="file-input" accept="image/*" id="designUpload" onchange="handleFileUpload(this)">
+                                <div class="file-input-display" id="fileDisplay">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                                    <p>Click or drag to upload your design</p>
+                                    <p class="file-name" id="fileName" style="display:none;"></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Special Instructions</label>
+                            <textarea class="form-textarea" placeholder="Any specific requirements for your custom print..." id="customNotes"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit" id="submitBtn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Submit via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Our Story -->
+            <section class="section story-section" id="story">
+                <div class="section-header">
+                    <div class="section-label">About Us</div>
+                    <h2 class="section-title">Our Story</h2>
+                    <p class="section-subtitle">From a small studio to a global fashion movement. Discover the journey behind AVERA.</p>
+                </div>
+                <div class="story-content">
+                    <div class="story-image" id="storyImage">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=750&fit=crop" alt="AVERA Fashion House Studio">
+                    </div>
+                    <div class="story-text" id="storyText">
+                        <h3>Crafted with Passion, Worn with Pride</h3>
+                        <p>Founded in 2024, AVERA Fashion House began as a vision to redefine modern streetwear. We believe that fashion is more than clothing &mdash; it's a statement of identity, a canvas for self-expression, and a bridge between luxury and urban culture.</p>
+                        <p>Every piece in our collection is meticulously designed using premium fabrics and sustainable practices. From our signature graphic tees to our oversized hoodies, each garment tells a story of craftsmanship and contemporary aesthetics.</p>
+                        <p>Our commitment goes beyond style. We partner with local artists and ethical manufacturers to ensure that every AVERA piece not only looks exceptional but also carries a positive impact.</p>
+                        <div class="story-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Unique Designs</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">10K+</div>
+                                <div class="stat-label">Happy Clients</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">Quality Promise</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-grid">
+                    <div>
+                        <div class="footer-brand">
+                            <div class="brand-logo">A</div>
+                            <div class="brand-name">AVERA <span>Fashion</span></div>
+                        </div>
+                        <p class="footer-desc">Redefining modern streetwear with luxury aesthetics. Premium quality, bold designs, and sustainable fashion for the contemporary individual.</p>
+                    </div>
+                    <div>
+                        <h4 class="footer-title">Shop</h4>
+                        <ul class="footer-links">
+                            <li><a href="#tshirts">T-Shirts</a></li>
+                            <li><a href="#hoodies">Hoodies</a></li>
+                            <li><a href="#pants">Pants</a></li>
+                            <li><a href="#printed">Printed Designs</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="footer-title">Company</h4>
+                        <ul class="footer-links">
+                            <li><a href="#story">Our Story</a></li>
+                            <li><a href="#customize">Custom Orders</a></li>
+                            <li><a href="https://wa.me/1234567890" target="_blank">Contact Us</a></li>
+                            <li><a href="#">Shipping Info</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="footer-title">Connect</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 AVERA Fashion House. All rights reserved.</p>
+                    <p>Crafted with excellence in every stitch.</p>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <div class="modal-icon">&#128100;</div>
+            <h3>Welcome Back</h3>
+            <p>Log in to access your account, track orders, and save your favorite styles.</p>
+            <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:20px;">
+                <input type="email" class="form-input" placeholder="Email address" style="background:var(--off-white);color:var(--black);border-color:var(--light-gray);">
+                <input type="password" class="form-input" placeholder="Password" style="background:var(--off-white);color:var(--black);border-color:var(--light-gray);">
+            </div>
+            <button class="btn btn-gold" style="width:100%;justify-content:center;" onclick="showToast('Login feature coming soon!')">Log In</button>
+            <button class="btn btn-outline" style="width:100%;justify-content:center;margin-top:10px;border-color:var(--light-gray);color:var(--text-muted);" onclick="closeLoginModal()">Cancel</button>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">&#10003;</div>
+        <span id="toastMessage">Message</span>
+    </div>
+'''
+
+with open('/mnt/agents/output/avera_fashion_house.html', 'a', encoding='utf-8') as f:
+    f.write(part2)
+print("Part 2 written successfully")
+part3 = '''
+    <script>
+        // ===== PRODUCT DATA =====
+        const products = [
+            { id: 1, name: "AVERA Essential Tee", category: "tshirt", price: 45, original: 65, badge: "Best Seller", image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=533&fit=crop" },
+            { id: 2, name: "Oversized Street Hoodie", category: "hoodie", price: 89, original: 120, badge: "New", image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=533&fit=crop" },
+            { id: 3, name: "Urban Cargo Pants", category: "pants", price: 75, original: 95, badge: null, image: "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=533&fit=crop" },
+            { id: 4, name: "Gold Accent Tee", category: "tshirt", price: 55, original: 70, badge: "Limited", image: "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=533&fit=crop" },
+            { id: 5, name: "Premium Zip Hoodie", category: "hoodie", price: 99, original: 130, badge: null, image: "https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?w=400&h=533&fit=crop" },
+            { id: 6, name: "Slim Fit Joggers", category: "pants", price: 65, original: 85, badge: "Hot", image: "https://images.unsplash.com/photo-1517438476312-10d79c077509?w=400&h=533&fit=crop" },
+            { id: 7, name: "Vintage Wash Tee", category: "tshirt", price: 50, original: null, badge: null, image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=533&fit=crop" },
+            { id: 8, name: "Tech Fleece Hoodie", category: "hoodie", price: 110, original: 140, badge: "Premium", image: "https://images.unsplash.com/photo-1620799140408-ed5341cd2431?w=400&h=533&fit=crop" },
+            { id: 9, name: "Wide Leg Trousers", category: "pants", price: 80, original: null, badge: "Trending", image: "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&h=533&fit=crop" }
+        ];
+
+        const designs = [
+            { id: 1, name: "Abstract Gold", desc: "Minimalist geometric art with gold foil accents on premium black cotton.", price: 55, tag: "Graphic Tee", image: "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=400&h=500&fit=crop" },
+            { id: 2, name: "Urban Graffiti", desc: "Bold street art inspired print featuring vibrant colors and raw energy.", price: 65, tag: "Hoodie", image: "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=400&h=500&fit=crop" },
+            { id: 3, name: "Monochrome Face", desc: "Striking portrait art in black and white for a sophisticated statement.", price: 50, tag: "Graphic Tee", image: "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=500&fit=crop" },
+            { id: 4, name: "Neon Dreams", desc: "Retro-futuristic design with neon gradients and cyberpunk aesthetics.", price: 70, tag: "Hoodie", image: "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=400&h=500&fit=crop" },
+            { id: 5, name: "Botanical Print", desc: "Delicate floral patterns meeting street style for a unique contrast.", price: 48, tag: "Graphic Tee", image: "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=400&h=500&fit=crop" },
+            { id: 6, name: "Typography King", desc: "Bold typographic statement piece with embossed lettering details.", price: 58, tag: "Hoodie", image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=500&fit=crop" }
+        ];
+
+        // ===== RENDER PRODUCTS =====
+        function renderProducts(category = 'all') {
+            const grid = document.getElementById('productGrid');
+            const filtered = category === 'all' ? products : products.filter(p => p.category === category);
+            
+            grid.innerHTML = filtered.map(product => `
+                <div class="product-card" data-category="${product.category}">
+                    <div class="product-image-wrap">
+                        <img src="${product.image}" alt="${product.name}" class="product-image" loading="lazy">
+                        ${product.badge ? `<span class="product-badge">${product.badge}</span>` : ''}
+                        <div class="product-overlay">
+                            <div class="product-quick-action">
+                                <a href="https://wa.me/1234567890?text=Hello%20AVERA!%20I%20want%20to%20order:%20${encodeURIComponent(product.name)}%20($${product.price})" target="_blank" class="btn btn-whatsapp btn-order">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                    Order on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">${product.category}</div>
+                        <h3 class="product-title">${product.name}</h3>
+                        <div class="product-price">
+                            $${product.price}
+                            ${product.original ? `<span class="original">$${product.original}</span>` : ''}
+                        </div>
+                        <a href="https://wa.me/1234567890?text=Hello%20AVERA!%20I%20want%20to%20order:%20${encodeURIComponent(product.name)}%20($${product.price})" target="_blank" class="btn btn-gold btn-order">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            Order on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+
+            // Animate cards
+            setTimeout(() => {
+                document.querySelectorAll('.product-card').forEach((card, i) => {
+                    setTimeout(() => card.classList.add('visible'), i * 80);
+                });
+            }, 50);
+        }
+
+        // ===== RENDER DESIGNS =====
+        function renderDesigns() {
+            const grid = document.getElementById('designsGrid');
+            grid.innerHTML = designs.map(design => `
+                <div class="design-card">
+                    <div class="design-image-wrap">
+                        <img src="${design.image}" alt="${design.name}" class="design-image" loading="lazy">
+                        <span class="design-tag">${design.tag}</span>
+                    </div>
+                    <div class="design-info">
+                        <h3 class="design-name">${design.name}</h3>
+                        <p class="design-desc">${design.desc}</p>
+                        <div class="design-meta">
+                            <span class="design-price">$${design.price}</span>
+                            <a href="https://wa.me/1234567890?text=Hello%20AVERA!%20I%20want%20to%20order:%20${encodeURIComponent(design.name)}%20Printed%20Design%20($${design.price})" target="_blank" class="btn btn-gold" style="padding:8px 18px;font-size:12px;">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="margin-right:6px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ===== CATEGORY TABS =====
+        document.addEventListener('click', (e) => {
+            if (e.target.classList.contains('category-tab')) {
+                document.querySelectorAll('.category-tab').forEach(t => t.classList.remove('active'));
+                e.target.classList.add('active');
+                renderProducts(e.target.dataset.category);
+            }
+        });
+
+        // ===== SIDEBAR ACTIVE STATE =====
+        function updateActiveNav() {
+            const sections = ['home', 'tshirts', 'hoodies', 'pants', 'printed', 'customize', 'story'];
+            const scrollPos = window.scrollY + 200;
+            
+            sections.forEach(id => {
+                const section = document.getElementById(id);
+                if (section) {
+                    const top = section.offsetTop;
+                    const bottom = top + section.offsetHeight;
+                    const link = document.querySelector(`a[data-section="${id}"]`);
+                    if (scrollPos >= top && scrollPos < bottom) {
+                        document.querySelectorAll('.sidebar-nav a').forEach(a => a.classList.remove('active'));
+                        if (link) link.classList.add('active');
+                    }
+                }
+            });
+        }
+
+        // ===== SCROLL ANIMATIONS =====
+        const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // ===== HEADER SCROLL =====
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            const currentScroll = window.scrollY;
+            
+            if (currentScroll > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            
+            updateActiveNav();
+            lastScroll = currentScroll;
+        });
+
+        // ===== SIDEBAR TOGGLE =====
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('open');
+        }
+
+        // Close sidebar when clicking a link (mobile)
+        document.querySelectorAll('.sidebar-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 992) {
+                    document.getElementById('sidebar').classList.remove('open');
+                }
+            });
+        });
+
+        // ===== MODAL =====
+        function showLoginModal() {
+            document.getElementById('loginModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeLoginModal() {
+            document.getElementById('loginModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        document.getElementById('loginModal').addEventListener('click', (e) => {
+            if (e.target === e.currentTarget) closeLoginModal();
+        });
+
+        // ===== TOAST =====
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3000);
+        }
+
+        // ===== FILE UPLOAD =====
+        function handleFileUpload(input) {
+            const file = input.files[0];
+            const previewArea = document.getElementById('previewArea');
+            const placeholder = document.getElementById('previewPlaceholder');
+            const fileName = document.getElementById('fileName');
+            
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    previewArea.classList.add('has-image');
+                    placeholder.style.display = 'none';
+                    
+                    // Remove existing preview image
+                    const existingImg = previewArea.querySelector('img');
+                    if (existingImg) existingImg.remove();
+                    
+                    const img = document.createElement('img');
+                    img.src = e.target.result;
+                    img.alt = 'Design Preview';
+                    previewArea.appendChild(img);
+                };
+                reader.readAsDataURL(file);
+                
+                fileName.textContent = file.name;
+                fileName.style.display = 'block';
+                showToast('Design uploaded successfully!');
+            }
+        }
+
+        // ===== CUSTOM SUBMIT =====
+        function handleCustomSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('customName').value;
+            const garment = document.getElementById('garmentType').value;
+            const notes = document.getElementById('customNotes').value;
+            const fileInput = document.getElementById('designUpload');
+            
+            let message = `Hello AVERA Fashion House!%0A%0AI would like to place a custom order:%0A%0A`;
+            message += `Name: ${encodeURIComponent(name)}%0A`;
+            message += `Garment: ${encodeURIComponent(garment)}%0A`;
+            if (notes) message += `Notes: ${encodeURIComponent(notes)}%0A`;
+            message += `%0AI have attached my design. Please confirm the order details.`;
+            
+            window.open(`https://wa.me/1234567890?text=${message}`, '_blank');
+            showToast('Redirecting to WhatsApp...');
+        }
+
+        // ===== INIT =====
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProducts();
+            renderDesigns();
+            
+            // Observe design cards
+            setTimeout(() => {
+                document.querySelectorAll('.design-card').forEach((card, i) => {
+                    observer.observe(card);
+                    setTimeout(() => card.classList.add('visible'), i * 100);
+                });
+            }, 100);
+            
+            // Observe story section
+            observer.observe(document.getElementById('storyImage'));
+            observer.observe(document.getElementById('storyText'));
+            
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        const offset = 80;
+                        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+                        window.scrollTo({ top, behavior: 'smooth' });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+'''
+
+with open('/mnt/agents/output/avera_fashion_house.html', 'a', encoding='utf-8') as f:
+    f.write(part3)
+print("Part 3 written successfully - File complete!")
+
+
